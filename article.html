@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="博客文章列表：支持关键词搜索与分类筛选。">
+  <title>文章列表 - 我的博客</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="article">
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">博</span>
+        <span>我的博客</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">主页</a>
+        <a href="article.html" class="active">文章列表</a>
+        <a href="guestbook.html">留言板</a>
+        <a href="about.html">关于我</a>
+        <a href="login.html">管理员登录</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ 页面标题 ============ -->
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>全部文章</h2>
+          <p class="sub">共 <strong id="result-count">0</strong> 篇文章 · 支持关键词搜索与分类筛选</p>
+        </div>
+      </div>
+
+      <!-- 搜索 + 分类筛选工具栏 -->
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon">🔍</span>
+          <input type="search" id="search-input" placeholder="搜索标题、摘要或标签…" aria-label="搜索文章">
+        </div>
+        <div class="chips" id="category-chips"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 文章网格 ============ -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="grid" id="article-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">博</span><span>我的博客</span></div>
+          <p>一个记录前端学习与生活思考的个人博客。愿每一次输出，都能成为下一次进步的起点。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <div class="links">
+            <a href="index.html">主页</a>
+            <a href="article.html">文章列表</a>
+            <a href="about.html">关于我</a>
+            <a href="guestbook.html">留言板</a>
+          </div>
+        </div>
+        <div>
+          <h4>后台入口</h4>
+          <div class="links">
+            <a href="login.html">管理员登录</a>
+            <a href="admin.html">后台管理</a>
+            <a href="publish.html">上传文章</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="管理员登录页面。">
+  <title>管理员登录 - 我的博客</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">博</span>
+        <span>我的博客</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">主页</a>
+        <a href="article.html">文章列表</a>
+        <a href="guestbook.html">留言板</a>
+        <a href="about.html">关于我</a>
+        <a href="login.html" class="active">管理员登录</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ 登录表单 ============ -->
+  <main class="auth-wrap">
+    <div class="auth-box">
+      <div class="brand">
+        <div class="logo-mark">博</div>
+        <h1>管理员登录</h1>
+        <p>登录后可管理文章与留言</p>
+      </div>
+
+      <div class="form-card">
+        <div class="alert" id="login-alert" role="alert"></div>
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="username">用户名 <span class="req">*</span></label>
+            <input class="form-control" type="text" id="username" name="username" placeholder="请输入用户名" autocomplete="username">
+          </div>
+          <div class="form-group">
+            <label for="password">密码 <span class="req">*</span></label>
+            <input class="form-control" type="password" id="password" name="password" placeholder="请输入密码" autocomplete="current-password">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">登 录</button>
+        </form>
+        <div class="auth-tip">演示账号：<strong>admin</strong> &nbsp;/&nbsp; 密码：<strong>123456</strong></div>
+      </div>
+
+      <p style="text-align:center;margin-top:18px;font-size:14px;">
+        <a href="index.html">← 返回前台主页</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="copyright" style="margin-top:0;border-top:none;">
+        © <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

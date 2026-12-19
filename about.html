@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于我：个人介绍、技能栈、成长经历与联系方式。">
+  <title>关于我 - 我的博客</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">博</span>
+        <span>我的博客</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">主页</a>
+        <a href="article.html">文章列表</a>
+        <a href="guestbook.html">留言板</a>
+        <a href="about.html" class="active">关于我</a>
+        <a href="login.html">管理员登录</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ 个人简介 ============ -->
+  <section class="about-hero">
+    <div class="container">
+      <div class="profile">
+        <div class="profile-photo">
+          <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=simple%20flat%20avatar%20illustration%20of%20a%20friendly%20young%20developer%2C%20indigo%20background%2C%20minimal%20style&image_size=portrait_4_3" alt="我的头像">
+        </div>
+        <div>
+          <h1>你好，我是小林 👋</h1>
+          <div class="role">前端学习者 · 内容记录者</div>
+          <p>我是一名正在学习 Web 前端的学生，喜欢把课堂上学到的知识做成一个个看得见的小项目。这个博客就是我练习「结构、表现、行为相分离」的作品：页面用语义化的 HTML 搭建，样式交给外部 CSS，交互由 JavaScript 完成。</p>
+          <div class="hero-actions" style="margin-top:22px;">
+            <a class="btn btn-primary" href="article.html">看看我的文章</a>
+            <a class="btn btn-outline" href="guestbook.html">给我留言</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 技能 + 联系方式 ============ -->
+  <section class="section">
+    <div class="container" style="display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start;">
+      <div class="form-card">
+        <h2 style="font-size:22px;font-weight:800;margin-bottom:22px;">我的技能栈</h2>
+
+        <div class="skill-bar">
+          <div class="label"><span>HTML / 语义化</span><span>90%</span></div>
+          <div class="track"><div class="fill" style="width:90%;"></div></div>
+        </div>
+        <div class="skill-bar" style="margin-top:18px;">
+          <div class="label"><span>CSS / 布局与响应式</span><span>85%</span></div>
+          <div class="track"><div class="fill" style="width:85%;"></div></div>
+        </div>
+        <div class="skill-bar" style="margin-top:18px;">
+          <div class="label"><span>JavaScript / DOM 交互</span><span>78%</span></div>
+          <div class="track"><div class="fill" style="width:78%;"></div></div>
+        </div>
+        <div class="skill-bar" style="margin-top:18px;">
+          <div class="label"><span>响应式与移动适配</span><span>80%</span></div>
+          <div class="track"><div class="fill" style="width:80%;"></div></div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h2 style="font-size:22px;font-weight:800;margin-bottom:22px;">联系方式</h2>
+        <ul class="mini-list">
+          <li><div class="d">邮箱</div><a href="mailto:xiaolin@example.com">xiaolin@example.com</a></li>
+          <li><div class="d">GitHub</div><a href="https://github.com/" target="_blank" rel="noopener">github.com/xiaolin</a></li>
+          <li><div class="d">所在城市</div><span style="color:var(--text);font-weight:500;">中国 · 杭州</span></li>
+          <li><div class="d">兴趣</div><span style="color:var(--text);font-weight:500;">编程、摄影、长跑</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 成长时间线 ============ -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>我的成长经历</h2>
+          <p class="sub">一路走来的几个关键节点</p>
+        </div>
+      </div>
+      <div class="form-card">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="time">2026 · 秋</div>
+            <div class="t">第一次写出完整的网页</div>
+            <p>学会用 HTML 搭结构、用 CSS 做样式，完成了人生第一个静态页面。</p>
+          </div>
+          <div class="timeline-item">
+            <div class="time">2026 · 冬</div>
+            <div class="t">掌握 JavaScript 与 DOM 操作</div>
+            <p>开始用脚本处理交互，做出了搜索、筛选、留言板等动态功能。</p>
+          </div>
+          <div class="timeline-item">
+            <div class="time">现在</div>
+            <div class="t">独立完成个人博客项目</div>
+            <p>把学到的知识整合成一个「前台 + 后台」的完整网站，并持续写作记录。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">博</span><span>我的博客</span></div>
+          <p>一个记录前端学习与生活思考的个人博客。愿每一次输出，都能成为下一次进步的起点。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <div class="links">
+            <a href="index.html">主页</a>
+            <a href="article.html">文章列表</a>
+            <a href="about.html">关于我</a>
+            <a href="guestbook.html">留言板</a>
+          </div>
+        </div>
+        <div>
+          <h4>后台入口</h4>
+          <div class="links">
+            <a href="login.html">管理员登录</a>
+            <a href="admin.html">后台管理</a>
+            <a href="publish.html">上传文章</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

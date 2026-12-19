@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="一个记录前端学习与生活思考的个人博客，包含文章、关于我与留言板。">
+  <title>我的博客 - 主页</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- ============ 顶部导航（前台） ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">博</span>
+        <span>我的博客</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" class="active">主页</a>
+        <a href="article.html">文章列表</a>
+        <a href="guestbook.html">留言板</a>
+        <a href="about.html">关于我</a>
+        <a href="login.html">管理员登录</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ Hero 首屏 ============ -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">✦ 记录 · 分享 · 成长</span>
+        <h1>把每一次学习，<br>都写成<span class="hl">看得见的成长</span></h1>
+        <p>你好，我是小林。这里记录我在前端路上的所见、所思与所得——从 HTML 语义化到 JavaScript 交互，把踩过的坑变成别人的路灯。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="article.html">浏览全部文章 →</a>
+          <a class="btn btn-outline" href="about.html">认识我</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num" id="stat-articles">0</div><div class="lbl">篇文章</div></div>
+          <div><div class="num" id="stat-categories">0</div><div class="lbl">个分类</div></div>
+          <div><div class="num" id="stat-messages">0</div><div class="lbl">条留言</div></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=aesthetic%20minimal%20workspace%20desk%20with%20laptop%20and%20coffee%2C%20soft%20indigo%20and%20cyan%20lighting%2C%20clean%20modern%20blog%20hero%20image&image_size=landscape_4_3" alt="博客首图">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 最新文章 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>最新文章</h2>
+          <p class="sub">最近写下的学习笔记与技术总结</p>
+        </div>
+        <a class="btn btn-ghost" href="article.html">查看全部 →</a>
+      </div>
+      <div class="grid" id="latest-articles"></div>
+    </div>
+  </section>
+
+  <!-- ============ 特色介绍 ============ -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="grid">
+        <article class="card" style="padding:26px;">
+          <div style="font-size:30px;">🧩</div>
+          <h3 class="card-title" style="margin-top:12px;">结构清晰</h3>
+          <p class="card-summary" style="flex:none;">全站使用语义化标签搭建页面骨架，让代码本身就成为一份可读的文档。</p>
+        </article>
+        <article class="card" style="padding:26px;">
+          <div style="font-size:30px;">🎨</div>
+          <h3 class="card-title" style="margin-top:12px;">视觉统一</h3>
+          <p class="card-summary" style="flex:none;">通过外部样式表与 CSS 变量统一配色、间距与圆角，站内风格始终一致。</p>
+        </article>
+        <article class="card" style="padding:26px;">
+          <div style="font-size:30px;">⚡</div>
+          <h3 class="card-title" style="margin-top:12px;">交互友好</h3>
+          <p class="card-summary" style="flex:none;">搜索、筛选、发布、留言全部由 JavaScript 驱动，操作即时有反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">博</span><span>我的博客</span></div>
+          <p>一个记录前端学习与生活思考的个人博客。愿每一次输出，都能成为下一次进步的起点。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <div class="links">
+            <a href="index.html">主页</a>
+            <a href="article.html">文章列表</a>
+            <a href="about.html">关于我</a>
+            <a href="guestbook.html">留言板</a>
+          </div>
+        </div>
+        <div>
+          <h4>后台入口</h4>
+          <div class="links">
+            <a href="login.html">管理员登录</a>
+            <a href="admin.html">后台管理</a>
+            <a href="publish.html">上传文章</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

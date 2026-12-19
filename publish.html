@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="上传 / 发布新文章。">
+  <title>上传文章 - 我的博客</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="publish">
+
+  <!-- ============ 顶部导航（后台） ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="admin.html">
+        <span class="logo-mark">博</span>
+        <span>博客后台</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="admin.html">后台管理</a>
+        <a href="publish.html" class="active">上传文章</a>
+        <a href="index.html">返回前台</a>
+        <button class="btn btn-ghost btn-sm" data-logout type="button">退出登录</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width:820px;">
+
+      <div class="admin-head">
+        <div>
+          <h1>上传文章</h1>
+          <p class="who">填写以下内容，发布后会立即出现在前台文章列表中</p>
+        </div>
+        <a class="btn btn-ghost" href="admin.html">← 返回管理</a>
+      </div>
+
+      <div class="form-card">
+        <div class="alert" id="publish-alert" role="alert"></div>
+        <form id="publish-form" novalidate>
+
+          <div class="form-group">
+            <label for="p-title">文章标题 <span class="req">*</span></label>
+            <input class="form-control" type="text" id="p-title" placeholder="例如：我的第一篇技术笔记">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="p-category">分类</label>
+              <input class="form-control" type="text" id="p-category" placeholder="例如：前端基础 / 随笔">
+            </div>
+            <div class="form-group">
+              <label for="p-tags">标签</label>
+              <input class="form-control" type="text" id="p-tags" placeholder="用逗号或空格分隔，如：CSS 布局">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="p-cover">封面图片链接</label>
+            <input class="form-control" type="url" id="p-cover" placeholder="https://…（留空则使用默认封面）">
+            <p class="form-hint">可粘贴任意网络图片地址；留空时会自动生成一张默认封面。</p>
+          </div>
+
+          <div class="form-group">
+            <label for="p-summary">文章摘要</label>
+            <textarea class="form-control" id="p-summary" rows="3" placeholder="一句话概括这篇文章，会显示在列表卡片上（留空则自动截取正文）"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="p-content">正文内容 <span class="req">*</span></label>
+            <textarea class="form-control" id="p-content" rows="10" placeholder="支持简单的 HTML 标签，如 <p>段落</p>、<h3>小标题</h3>、<ul><li>列表</li></ul>"></textarea>
+            <p class="form-hint">提示：可直接粘贴带 HTML 标签的内容，页面会按原样渲染。</p>
+          </div>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <button class="btn btn-primary" type="submit">发布文章</button>
+            <button class="btn btn-ghost" type="reset">清空</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="copyright" style="margin-top:0;border-top:none;">
+        © <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="文章详情页，展示文章正文、作者信息与相关推荐。">
+  <title>文章详情 - 我的博客</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail">
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">博</span>
+        <span>我的博客</span>
+      </a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">主页</a>
+        <a href="article.html" class="active">文章列表</a>
+        <a href="guestbook.html">留言板</a>
+        <a href="about.html">关于我</a>
+        <a href="login.html">管理员登录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-root">
+
+    <!-- ============ 文章头部 ============ -->
+    <section class="article-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">主页</a> / <a href="article.html">文章列表</a> / <span>正文</span>
+        </div>
+        <h1 id="detail-title">加载中…</h1>
+        <div class="meta">
+          <span>👤 <span id="detail-author">博主</span></span>
+          <span>📅 <span id="detail-date">—</span></span>
+          <span>🏷️ <span id="detail-category">—</span></span>
+          <span>⏱️ 阅读约 <span id="detail-readtime">—</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 正文 + 侧栏 ============ -->
+    <div class="container article-layout">
+      <div>
+        <div class="article-cover" id="detail-cover"></div>
+        <article class="article-content" id="detail-content">
+          <p>正在加载文章内容…</p>
+        </article>
+        <div class="tags" id="detail-tags" style="margin-top:22px;"></div>
+      </div>
+
+      <!-- 侧边栏 -->
+      <aside class="sidebar">
+        <div class="side-card side-author">
+          <div class="avatar">林</div>
+          <div class="name">小林同学</div>
+          <p class="bio">前端学习中，喜欢把复杂的知识讲简单。</p>
+          <a class="btn btn-outline btn-sm" href="about.html">了解我</a>
+        </div>
+        <div class="side-card">
+          <h3>相关推荐</h3>
+          <ul class="mini-list" id="related-list">
+            <li class="d">加载中…</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>想说什么？</h3>
+          <p style="font-size:14.5px;color:var(--text-muted);">对这篇文章有想法，欢迎到留言板聊聊。</p>
+          <a class="btn btn-primary btn-block" href="guestbook.html" style="margin-top:14px;">前往留言板</a>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">博</span><span>我的博客</span></div>
+          <p>一个记录前端学习与生活思考的个人博客。愿每一次输出，都能成为下一次进步的起点。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <div class="links">
+            <a href="index.html">主页</a>
+            <a href="article.html">文章列表</a>
+            <a href="about.html">关于我</a>
+            <a href="guestbook.html">留言板</a>
+          </div>
+        </div>
+        <div>
+          <h4>后台入口</h4>
+          <div class="links">
+            <a href="login.html">管理员登录</a>
+            <a href="admin.html">后台管理</a>
+            <a href="publish.html">上传文章</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© <span data-year>2026</span> 我的博客 · 课程作业演示 · 结构 / 表现 / 行为 相分离</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
